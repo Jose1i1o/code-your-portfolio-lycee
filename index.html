@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" href="./img/mariobross.png" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Lusitana&family=Open+Sans&family=Raleway&display=swap"
+			rel="stylesheet"
+		/>
+		<link href="styles.css" rel="stylesheet" type="text/css" />
+		<script
+			src="https://kit.fontawesome.com/5a1c50331f.js"
+			crossorigin="anonymous"
+		></script>
+		<script defer src="./index.js"></script>
+		<title>Título de la página</title>
+	</head>
+
+	<body>
+		<!-- Navigation_section -->
+
+		<!--
+    Esta sección es el menú hamburguesa que aparecerá en dispositivos pequeños
+  -->
+		<div class="hamburger">
+			<div class="_layer -top"></div>
+			<div class="_layer -mid"></div>
+			<div class="_layer -bottom"></div>
+		</div>
+		<!--
+    Este es el menú principal, podeis cambiar o modificar las opciones a vuestro gusto
+  -->
+		<nav id="nav" class="navbar">
+			<a href="#home">Home</a>
+			<a href="#service">Sobre mí</a>
+			<a href="#experience">Experiencia</a>
+			<a href="#portfolio">Portfolio</a>
+			<a href="#news">Noticias</a>
+			<a href="#contact">Contacto</a>
+		</nav>
+
+		<!--Hero_Section-->
+
+		<section id="home" class="container--header bg-red">
+			<div class="container--header__left">
+				<!--
+        En esta sección puedes poner información sobre ti, el apartado <strong> lo puedes substituir por el nombre del personaje y el <p>
+        por una descripción y sobre lo que le gusta hacer, por ejemplo.
+      -->
+
+				<h2>
+					<strong>Nombre</strong>
+				</h2>
+				<p>
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+					eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+					minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+					aliquip ex ea commodo consequat. Duis aute irure dolor in
+					reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+					pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+					culpa qui officia deserunt mollit anim id est laborum.
+				</p>
+
+				<!--
+        AQuí ponemos los enlaces a redes sociales
+      -->
+
+				<div class="social__links--container">
+					<img id="clickMe" src="./img/facebook.png" alt="facebook" />
+					<img src="./img/x.png" alt="x" />
+					<img src="./img/instagram.png" alt="instagram" />
+					<img src="./img/linkedIn.png" alt="linkedin" />
+				</div>
+			</div>
+			<div class="container--header__right">
+				<!--
+        Y aquí, por ejemplo, puedes modificar el path de la imagen para que sea la foto que quieras la que aparezca al lado del texto.
+      -->
+
+				<img alt="Mario Bros" src="./img/mariobross.png" />
+			</div>
+		</section>
+
+		<!--About_me-->
+
+		<section id="service" class="about-me">
+			<h2>
+				<strong>Sobre mí</strong>
+			</h2>
+			<p>
+				Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+				tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+				veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+				commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+				velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
+				occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+				mollit anim id est laborum.
+			</p>
+			<div class="container-first">
+				<div class="container-first__left">
+					<!--
+            Esta sección la puedes completar con los objetivos del personaje. ¿Cómo quiere crecer como héroe?
+          -->
+					<h2>
+						<strong>Objetivos</strong>
+					</h2>
+
+					<p>
+						Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+						eiusmod tempor incididunt ut labore et dolore magna aliqua.
+					</p>
+
+					<ul class="about-us-list">
+						<li class="checks">Lorem ipsum dolor sit amet</li>
+						<li class="checks">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit
+						</li>
+						<li class="checks">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+							eiusmod tempor
+						</li>
+						<li class="checks">Lorem ipsum dolor sit amet</li>
+					</ul>
+				</div>
+				<div class="container-first__right">
+					<h2>
+						<strong>Habilidades</strong>
+					</h2>
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+
+					<!--
+            ¿Cuántos conocimientos tiene? Puedes seguir esta lista con los skills o conocimientos para que aparezcan en el portfolio.
+          -->
+
+					<span><b>Lorem ipsum</b></span>
+					<progress class="progress--bar" max="100" value="95"></progress>
+					<span><b>Lorem ipsum</b></span>
+					<progress class="progress--bar" max="100" value="25"></progress>
+					<span><b>Lorem ipsum</b></span>
+					<progress class="progress--bar" max="100" value="85"></progress>
+					<span><b>Lorem ipsum</b></span>
+					<progress class="progress--bar" max="100" value="100"></progress>
+				</div>
+			</div>
+		</section>
+
+		<!--Pipe-->
+
+		<!--
+      Personaliza los separadores.
+    -->
+
+		<section class="container--pipe">
+			<img src="./img/pipe.gif" id="pipe" class="pipe" />
+			<img
+				src="./img/mario.gif"
+				id="marioBehindPipe"
+				class="mario-behind-pipe"
+			/>
+		</section>
+
+		<!--Experience-->
+
+		<section class="container-experience bg-red" id="experience">
+			<div>
+				<h2>
+					<strong>Experiencia</strong>
+				</h2>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+
+				<!--
+          ¿Qué experiencia tiene nuestro personaje? Expón los trabajos que ha tenido.
+        -->
+
+				<div class="container-experience--schema">
+					<div class="message-item message-inner">
+						<div class="message-inner">
+							<div class="message-head">
+								<div class="user-detail">
+									<h5>Lorem ipsum dolor sit amet</h5>
+									<div class="post-meta">Octubre 20' - Enero 24'</div>
+								</div>
+							</div>
+							<div>
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+								eiusmod tempor incididunt ut labore et dolore magna aliqua.
+							</div>
+						</div>
+					</div>
+
+					<div class="message-item message-inner">
+						<div class="message-inner">
+							<div class="message-head">
+								<div class="user-detail">
+									<h5>Lorem ipsum</h5>
+									<div class="post-meta">Mayo 15'- Octubre 20'</div>
+								</div>
+							</div>
+							<div>
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+								eiusmod tempor incididunt ut labore et dolore magna aliqua.
+							</div>
+						</div>
+					</div>
+
+					<div class="message-item message-inner">
+						<div class="message-inner">
+							<div class="message-head">
+								<div class="user-detail">
+									<h5>Lorem ipsum</h5>
+									<div class="post-meta">Mayo 04'- Octubre 14'</div>
+								</div>
+							</div>
+							<div>
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+								eiusmod tempor incididunt ut labore et dolore magna aliqua.
+							</div>
+						</div>
+					</div>
+
+					<div class="message-item message-inner">
+						<div class="message-inner">
+							<div class="message-head">
+								<div class="user-detail">
+									<h5>Lorem ipsum</h5>
+									<div class="post-meta">Mayo 01'- Octubre 04'</div>
+								</div>
+							</div>
+							<div>
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+								eiusmod tempor incididunt ut labore et dolore magna aliqua.
+							</div>
+						</div>
+					</div>
+
+					<!--
+            Si tiene más experiencia sigue el esquema del resto de ejemplos y añade mas campos a partir de este punto.
+          -->
+				</div>
+			</div>
+		</section>
+
+		<!-- Portfolio Wrapper -->
+
+		<!--
+      Añade videos de las experiencias que quieres que aparezcan en el portfolio.
+    -->
+
+		<section class="container-portfolio" id="portfolio">
+			<h2>
+				<strong>Portfolio</strong>
+			</h2>
+			<p>
+				Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+				tempor incididunt ut labore et dolore magna aliqua.
+			</p>
+			<div class="container-portfolio__post">
+				<figure>
+					<iframe
+						width="560"
+						height="315"
+						src="https://www.youtube.com/embed/dhrLoM6UqGI?controls=0"
+						title="YouTube video player"
+						frameborder="0"
+						allow="
+							accelerometer;
+							autoplay;
+							clipboard-write;
+							encrypted-media;
+							gyroscope;
+							picture-in-picture;
+						"
+						allowfullscreen
+					>
+					</iframe>
+					<figcaption>Lorem ipsum dolor sit amet</figcaption>
+				</figure>
+				<figure>
+					<iframe
+						width="560"
+						height="315"
+						src="https://www.youtube.com/embed/rsTUqMHGnlg?controls=0"
+						title="YouTube video player"
+						frameborder="0"
+						allow="
+							accelerometer;
+							autoplay;
+							clipboard-write;
+							encrypted-media;
+							gyroscope;
+							picture-in-picture;
+						"
+						allowfullscreen
+					></iframe>
+					<figcaption>Lorem ipsum dolor sit amet</figcaption>
+				</figure>
+				<figure>
+					<iframe
+						width="560"
+						height="315"
+						src="https://www.youtube.com/embed/Jdue26wGE8M?controls=0"
+						title="YouTube video player"
+						frameborder="0"
+						allow="
+							accelerometer;
+							autoplay;
+							clipboard-write;
+							encrypted-media;
+							gyroscope;
+							picture-in-picture;
+						"
+						allowfullscreen
+					>
+					</iframe>
+					<figcaption>Lorem ipsum dolor sit amet</figcaption>
+				</figure>
+				<figure>
+					<iframe
+						width="560"
+						height="315"
+						src="https://www.youtube.com/embed/N_Hw_M5ENCQ?controls=0"
+						title="YouTube video player"
+						frameborder="0"
+						allow="
+							accelerometer;
+							autoplay;
+							clipboard-write;
+							encrypted-media;
+							gyroscope;
+							picture-in-picture;
+						"
+						allowfullscreen
+					>
+					</iframe>
+					<figcaption>Lorem ipsum dolor sit amet</figcaption>
+				</figure>
+				<figure>
+					<iframe
+						width="560"
+						height="315"
+						src="https://www.youtube.com/embed/7rIkmpoaiWc?controls=0"
+						title="YouTube video player"
+						frameborder="0"
+						allow="
+							accelerometer;
+							autoplay;
+							clipboard-write;
+							encrypted-media;
+							gyroscope;
+							picture-in-picture;
+						"
+						allowfullscreen
+					>
+					</iframe>
+					<figcaption>Lorem ipsum dolor sit amet</figcaption>
+				</figure>
+				<figure>
+					<iframe
+						width="560"
+						height="315"
+						src="https://www.youtube.com/embed/OrLEHNF8qTg"
+						title="YouTube video player"
+						frameborder="0"
+						allow="
+							accelerometer;
+							autoplay;
+							clipboard-write;
+							encrypted-media;
+							gyroscope;
+							picture-in-picture;
+						"
+						allowfullscreen
+					>
+					</iframe>
+					<figcaption>Lorem ipsum dolor sit amet</figcaption>
+				</figure>
+			</div>
+			<!--
+      Añade más videos a partir de este punto si necesitas. Recuerda seguir la estructura de los anteriores.
+      Si es un video de Youtube recuerda poner el video con el link de "embed" no el de "watch" ej: https://www.youtube.com/embed/dQw4w9WgXcQ
+    --></section>
+
+		<!-- News -->
+
+		<!--
+			Esta sección muestra noticias relacionadas con tu personaje.
+			El contenido se carga automáticamente desde una API en index.js.
+		-->
+		<section id="news" class="container-news">
+			<h2>
+				<strong>Noticias</strong>
+			</h2>
+			<p>Las últimas noticias sobre nuestro personaje.</p>
+			<div id="marioNews" class="container-news__post"></div>
+		</section>
+
+		<!--Footer-->
+
+		<section id="contact" class="container-form">
+			<h2>
+				<strong>Contacto</strong>
+			</h2>
+			<!--
+				Formulario de contacto: los usuarios pueden enviar un mensaje.
+				Puedes cambiar los campos o añadir más si lo necesitas.
+			-->
+			<form class="contact-form">
+				<div class="form-field col x-50">
+					<input id="name" class="input-text js-input" type="text" required />
+					<label class="label" for="name">Nombre</label>
+				</div>
+				<div class="form-field col x-50">
+					<input id="email" class="input-text js-input" type="email" required />
+					<label class="label" for="email">E-mail</label>
+				</div>
+				<div class="form-field col x-100">
+					<input
+						id="message"
+						class="input-text js-input"
+						type="text"
+						required
+					/>
+					<label class="label" for="message">Mensaje</label>
+				</div>
+				<button id="submit" class="submit-btn">Enviar</button>
+			</form>
+		</section>
+
+		<footer>
+			<!--
+        Añade todo lo que quieras en el footer.
+      -->
+
+			<div class="copyright">
+				&copy; APIPANA CODING SOCIETY, <span id="copyright-year"></span>
+			</div>
+		</footer>
+	</body>
+</html>
