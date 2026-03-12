@@ -95,7 +95,7 @@ Como ayuda extra os dejamos este [vídeo explicativo](https://www.youtube.com/wa
 2. Una vez dentro, arrastrad la carpeta del proyecto directamente a la página de Netlify.
 3. ¡Listo! Tendréis un enlace público para compartir vuestro portfolio.
 
-¿Queréis ver nuestra versión del portfolio? Podéis verla [aquí](https://cerulean-brioche-27d0aa.netlify.app).
+¿Queréis ver nuestra versión del portfolio? Podéis verla [aquí](https://effortless-salmiakki-474c5a.netlify.app/).
 
 Si subís vuestra web, ¡no olvidéis compartirla con nosotros! Nos encantará ver el resultado, y compartir con otras personas el buen trabajo que habéis hecho en esta sesión. Podéis encontrarnos en [Instagram](https://www.instagram.com/apipana_io/) o [LinkedIn](https://es.linkedin.com/company/apipana-io), además de ver nuestro contenido en [YouTube](https://www.youtube.com/@Apipana_io) para conocernos mejor y adentraros un poco más en el mundo de la programación.
 
